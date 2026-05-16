@@ -1,0 +1,14 @@
+openapi: 3.0.1
+
+info:
+  title: Finances API
+  description: API de gerenciamento financeiro
+  version: 1.0.0
+
+servers:
+  - url: http://localhost:8080
+
+paths: {}
+
+components:
+  schemas: {}
